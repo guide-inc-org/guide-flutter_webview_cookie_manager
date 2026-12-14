@@ -26,8 +26,6 @@ android {
     namespace 'io.flutter.plugins.webview_cookie_manager'
     compileSdk 34
 
-    namespace "io.flutter.plugins.webview_cookie_manager"
-
     defaultConfig {
         minSdkVersion 23
     }
@@ -35,8 +33,10 @@ android {
         disable 'InvalidPackage'
     }
 
-    sourceCompatibility = JavaVersion.VERSION_1_8
-    targetCompatibility = JavaVersion.VERSION_1_8
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
 }
 
 dependencies {

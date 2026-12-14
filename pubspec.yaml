@@ -24,4 +24,5 @@ flutter:
         package: io.flutter.plugins.webview_cookie_manager
         pluginClass: WebviewCookieManagerPlugin
       ios:
-        pluginClass: WebviewCookieManagerPlugin
+        # The Objective-C wrapper was removed for Swift Package Manager (one language per target).
+        pluginClass: SwiftWebviewCookieManagerPlugin
